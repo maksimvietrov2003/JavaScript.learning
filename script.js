@@ -61,69 +61,69 @@ console.log(`${firstName} ${lastName}`)
 // Виведи всі ці результати в консоль.
 // ```
 
-let a = 2;
-let b = 8;
+// let a = 2;
+// let b = 8;
 
-let sum = a + b;
-let difference = a - b;
-let product = a * b;
-let quotient = a / b;
+// let sum = a + b;
+// let difference = a - b;
+// let product = a * b;
+// let quotient = a / b;
 
-console.log(`sum ${sum}, difference ${difference}, product ${product}, quotient ${quotient}`)
-// ---
+// console.log(`sum ${sum}, difference ${difference}, product ${product}, quotient ${quotient}`)
+// // ---
 
-// ```
-// Створи змінну radius і присвой їй деяке значення (наприклад, 5).
-// Використай формулу площі кола (π * r²) для обчислення площі кола з радіусом, який було встановлено.
-// Використовуй значення π = 3.14. Запиши результат у змінну area.
-// Виведи area в консоль.
-// ```
- let radius = 5;
+// // ```
+// // Створи змінну radius і присвой їй деяке значення (наприклад, 5).
+// // Використай формулу площі кола (π * r²) для обчислення площі кола з радіусом, який було встановлено.
+// // Використовуй значення π = 3.14. Запиши результат у змінну area.
+// // Виведи area в консоль.
+// // ```
+//  let radius = 5;
  
- let result =  3.14 * radius ** 2;  
+//  let result =  3.14 * radius ** 2;  
 
- console.log(`result radius ${result}`)
-// ---
+//  console.log(`result radius ${result}`)
+// // ---
 
-// ```
-// Створи змінну someString і присвой їй будь-який рядок.
-// Обчисли довжину цього рядка, використовуючи властивість .length.
-// Виведи довжину рядка в консоль.
-// ```
+// // ```
+// // Створи змінну someString і присвой їй будь-який рядок.
+// // Обчисли довжину цього рядка, використовуючи властивість .length.
+// // Виведи довжину рядка в консоль.
+// // ```
 
-let someString = "heelo"
+// let someString = "heelo"
 
-console.log(someString.length);
-// ---
+// console.log(someString.length);
+// // ---
 
-// ```
-// Створи змінну someString і присвой їй будь-який рядок.
-// Створи змінну firstLetter і присвой їй першу літеру рядка someString.
-// Створи змінну lastLetter і присвой їй останню літеру рядка someString.
-// ```
+// // ```
+// // Створи змінну someString і присвой їй будь-який рядок.
+// // Створи змінну firstLetter і присвой їй першу літеру рядка someString.
+// // Створи змінну lastLetter і присвой їй останню літеру рядка someString.
+// // ```
 
-// ---
+// // ---
 
-let someString1 = "What are you"; 
+// let someString1 = "What are you"; 
 
-let firstLetter = someString1[0];
+// let firstLetter = someString1[0];
 
-let lastLetter = someString1[someString1.length -1];
+// let lastLetter = someString1[someString1.length -1];
 
-console.log(`someString = ${someString1}, firstLetter = ${firstLetter}, lastLetter = ${lastLetter}`);
-// ```
-// Створи дві змінних str1 та str2.
-// Отримай з кожної змінної останню літеру
-// Створи третю змінну де обєднай попередні літери
-// Приклад: для рядків "HELLO" та "WORLD" результатом буде рядок "OD"
-// ```
+// console.log(`someString = ${someString1}, firstLetter = ${firstLetter}, lastLetter = ${lastLetter}`);
+// // ```
+// // Створи дві змінних str1 та str2.
+// // Отримай з кожної змінної останню літеру
+// // Створи третю змінну де обєднай попередні літери
+// // Приклад: для рядків "HELLO" та "WORLD" результатом буде рядок "OD"
+// // ```
 
-let str1 = "sdfdsfsd"
-let str2 = "sdfsdfsda"
+// let str1 = "sdfdsfsd"
+// let str2 = "sdfsdfsda"
 
-let resultStr = str1[str1.length -1] + str2[str2.length -1];
+// let resultStr = str1[str1.length -1] + str2[str2.length -1];
 
-console.log(resultStr)
+// console.log(resultStr)
 
 // ---
 
@@ -132,6 +132,15 @@ console.log(resultStr)
 
 // Створи нову змінну до якої потрібно записати результат математичної операції а саме:
 // userValue помножити на число 5 у степені (кількість цифр у змінній userValue).
+
+
+
+// let number = 12;
+// let str = String(number)
+
+// let result = number * 5 ** str.length;
+// console.log(result)
+
 
 // Приклади:
 // для числа 1 = 1 * 5^1 = 5;
@@ -148,10 +157,12 @@ console.log(resultStr)
 
 // const apples = 47;
 // const grapes = 135;
-// const total = ;
+// const total = apples + grapes ;
 // console.log(total)
-// const diff = ;
+// const diff = grapes - apples ;
 // console.log(diff)
+
+
 
 // ```
 
@@ -161,9 +172,9 @@ console.log(resultStr)
 // Замінити вираз перевизначення комбінованим оператором `+=`.
 
 // let students = 100;
-// students = students + 50;
+// students +=  50;
 // console.log(students);
-// ```
+// // ```
 
 // ---
 
@@ -177,13 +188,14 @@ console.log(resultStr)
 
 // ---
 
-// ```
+// // ```
 // Склади фразу за допомогою шаблонних рядків `A has B bots in stock`, де A, B -
 // змінні вставлені у рядок.
 
 // const companyName = "Cyberdyne Systems";
 // const repairBots = 150;
 // const defenceBots = 50;
-// const message = ``;
+
+// const message = `${companyName} has ${repairBots + defenceBots} bots in stock `;
 // console.log(message); // "Cyberdyne Systems has 200 bots in stock"
 // ```
